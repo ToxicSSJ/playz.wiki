@@ -14,12 +14,12 @@ Las secciones estarán divididas en hasta 2 partes:
 1. [**General**](#1-general)
 	1. [Comentarios](#comentarios)
 	2. [Web.PHP](#webphp)
-	3. [Filename](#filename)
+	3. [Modelo](#modelo)
 2. [**Blade**](#2-blade)
 3. [**Propiedades**](#3-pripiedades)
 	1. [Test](#1-test)
 
-&#9650; [Table of Contents](#table-of-contents)
+&#9650; [Tabla de Contenidos](#tabla-de-contenidos)
 
 <!-- ------------------------------ -->
 
@@ -68,15 +68,66 @@ Se hace referencia a la función del controlador.
 
 <!-- ------------------------------ -->
 
-### 3. Web.PHP
+### 3. Modelo
 
 <pre lang=php>
-&lt;?php
+<?php
 
-use Illuminate\Support\Facades\Route;
+namespace App;
 
-Route::post('/audio/save', 'AudioController@save')->name("audio.save");
+use Illuminate\Database\Eloquent\Model;
+
+class Audio extends Model
+{
+
+    protected $table = 'audios';
+
+}
  
 </pre>
 
-Se hace referencia a la función del controlador.
+Se agrega el nombre de la tabla en el modelo.
+
+<!-- ------------------------------ -->
+
+### 4. Blade
+
+<pre lang=php>
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Audio extends Model
+{
+
+    protected $table = 'audios';
+
+}
+ 
+</pre>
+
+Se utiliza el layout base para el estilo.
+
+<!-- ------------------------------ -->
+
+### 3. Blade
+
+<pre lang=php>
+<?php
+
+namespace App;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Audio extends Model
+{
+
+    protected $table = 'audios';
+
+}
+ 
+</pre>
+
+Se utiliza el layout base para el estilo.
