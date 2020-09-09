@@ -10,3 +10,10 @@ Las secciones estarán divididas en hasta 2 partes:
 <!-- ---------------------------------------------------------------------- -->
 
 ## Tabla de Contenidos
+
+1. [**Rutas**](#1-rutas)
+	1. [Web.PHP](#webphp)
+	2. [Filename](#filename)
+2. [**Blade**](#2-blade)
+3. [**Propiedades**](#3-pripiedades)
+	1. [Test](#1-test)
