@@ -38,6 +38,6 @@ Todas las reglas aquí escritas se usarán para definir el la forma en la que se
 
 <!-- ------------------------------ -->
 
-### 5. Schemas
+### 6. Schemas
 
 * Al cambiar schemas comentar los cambios para poderlos tener en cuenta.
