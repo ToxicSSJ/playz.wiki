@@ -2,24 +2,10 @@
 
 Todas las reglas aquí escritas se usarán para definir el estilo de programación que se usará en el proyecto PlayZ.
 
-Las secciones estarán divididas en hasta 2 partes:
+Algunas de las secciones estarán divididas en hasta 2 partes:
 
 1. Vista previa de las reglas con sus ejemplos.
 2. Algunas reglas con ejemplos de cosas que se deben hacer y cosas que no se deben hacer.
-
-<!-- ---------------------------------------------------------------------- -->
-
-## Tabla de Contenidos
-
-1. [**General**](#1-general)
-	1. [Comentarios](#comentarios)
-	2. [Web.PHP](#webphp)
-	3. [Modelo](#modelo)
-2. [**Blade**](#2-blade)
-3. [**Propiedades**](#3-pripiedades)
-	1. [Test](#1-test)
-
-&#9650; [Tabla de Contenidos](#tabla-de-contenidos)
 
 <!-- ------------------------------ -->
 
@@ -49,85 +35,79 @@ Las secciones estarán divididas en hasta 2 partes:
  
 </pre>
 
-&#9650; [Comentarios](#comentarios)
-
 <!-- ------------------------------ -->
 
-### 2. Web.PHP
+### 2. Constantes
 
-<pre lang=php>
-&lt;?php
+Todas las constantes deben ser escritas en mayusculas.
 
-use Illuminate\Support\Facades\Route;
-
-Route::post('/audio/save', 'AudioController@save')->name("audio.save");
- 
-</pre>
-
-Se hace referencia a la función del controlador.
-
-<!-- ------------------------------ -->
-
-### 3. Modelo
-
-<pre lang=php>
+~~~php
 <?php
+namespace Vendor\Model;
 
-namespace App;
+class Example
+{
+    const DUMMY = 'dummyDim';
+}
+~~~
 
-use Illuminate\Database\Eloquent\Model;
+<!-- ------------------------------ -->
 
-class Audio extends Model
+### 3. Clases
+
+Las clases se deben declarar con la primera letra en mayúsculas.
+
+~~~php
+<?php
+namespace Vendor\Model;
+
+class Example
+{}
+~~~
+
+<!-- ------------------------------ -->
+
+### 4. Metodos
+
+Los nombres de los metodos deben ser declarados en `camelCase()`.
+
+~~~php
+<?php
+namespace Vendor\Model;
+
+class Example
 {
 
-    protected $table = 'audios';
+  public function camelCase() {
+
+  }
 
 }
- 
-</pre>
-
-Se agrega el nombre de la tabla en el modelo.
+~~~
 
 <!-- ------------------------------ -->
 
-### 4. Blade
+### 5. Tabulación
 
-<pre lang=php>
-<?php
-
-namespace App;
-
-use Illuminate\Database\Eloquent\Model;
-
-class Audio extends Model
-{
-
-    protected $table = 'audios';
-
-}
- 
-</pre>
-
-Se utiliza el layout base para el estilo.
+Utilizar 4 espacios en vez del carácter de tabulación tipico.
 
 <!-- ------------------------------ -->
 
-### 3. Blade
+### 6. Blade Funciones
 
-<pre lang=php>
-<?php
+Por cada etiqueta de función blade utilizar espacios de tabulación para un mejor ordenamiento del codigo.
 
-namespace App;
+~~~php
+@if(Auth::user()->isAdmin() && !$user->isAdmin())
+    <p>{{ __('audios.admin_panel') }}</p>
+    <a href="{{ route("users.delete", $user->getId()) }}"><i class="fas fa-trash" title="{{ __('audios.delete') }}"></i> Delete User</a>
+@endif
+~~~
 
-use Illuminate\Database\Eloquent\Model;
+<!-- ------------------------------ -->
 
-class Audio extends Model
-{
+### 7. Las etiquetas HTML deben estar en minusculas.
 
-    protected $table = 'audios';
-
-}
- 
-</pre>
-
-Se utiliza el layout base para el estilo.
+~~~php
+<title></title>
+~~~
