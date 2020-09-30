@@ -41,3 +41,21 @@ Todas las reglas aquí escritas se usarán para definir el la forma en la que se
 ### 6. Schemas
 
 * Al cambiar schemas comentar los cambios para poderlos tener en cuenta.
+
+<!-- ------------------------------ -->
+
+### 7. CSS
+
+* Todos los css deben ir en la carpeta de CSS que están en assets.
+
+<!-- ------------------------------ -->
+
+### 8. JS
+
+* Todos los js deben ir en la carpeta de JS que están en assets.
+
+<!-- ------------------------------ -->
+
+### 9. Images
+
+* Todas las imágenes deben ir en la carpeta img que está en assets.
